@@ -27,5 +27,5 @@ Jogo educacional desenvolvido na Unity com foco em conscientização ambiental a
 
 ## Contato
 
-* LinkedIn: (cole aqui o link do seu LinkedIn)
+* LinkedIn: www.linkedin.com/in/gabriel-santos-figueiredo-dev
 * E-mail: [gsantosfigueiredo269@gmail.com](mailto:gsantosfigueiredo269@gmail.com)
