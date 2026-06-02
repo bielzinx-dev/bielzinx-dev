@@ -1,16 +1,31 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**bielzinx-dev/bielzinx-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Gabriel Santos Figueiredo.
 
-Here are some ideas to get you started:
+🎓 Estudante de Ciência da Computação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎮 Formação Técnica em Jogos Digitais
+
+💻 Desenvolvedor C# e Unity
+
+🚀 Buscando evoluir constantemente nas áreas de programação, desenvolvimento de software e tecnologia.
+
+## Tecnologias
+
+* C#
+* Unity
+* Git
+* GitHub
+* Excel
+* Lógica de Programação
+
+## Projeto em Destaque
+
+### Recicle
+
+Jogo educacional desenvolvido na Unity com foco em conscientização ambiental através da coleta seletiva.
+
+## Contato
+
+* LinkedIn: (cole aqui o link do seu LinkedIn)
+* E-mail: [gsantosfigueiredo269@gmail.com](mailto:gsantosfigueiredo269@gmail.com)
